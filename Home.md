@@ -1,8 +1,8 @@
 Welcome to the -Web-tekniikat wiki!
 ## Git Github: <br>
-Task 1.1 tehty <br> Task 1.3 vielä kesken IU <br> 
+Task 1.1 tehty <br> Task 1.3 tehty <br> 
 ## UI Desing: <br>
-Sivun UI-suunnitelmat ja UI:n toteutus vielä kesken<br>
+Sivun UI-suunnitelmat ja UI:n toteutus tehty<br>
 ## Advanced JavaScript: <br>
 Tehtävä 3 tehty vajaavaisesti<br>
 ## Bootstrap: <br>
